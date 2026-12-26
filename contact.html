@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment &amp; Location | PerfectBite Orthodontic Center</title>
+    <meta
+      name="description"
+      content="Book your orthodontic consultation. Call, chat on WhatsApp, or get Google Maps directions directly to our clinic."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" href="assets/site-icon.ico" type="image/x-icon" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body data-page="contact">
+    <div class="top-bar" id="siteTopBar"></div>
+    <header class="header" id="header"></header>
+
+    <main>
+      <section class="page-header text-center">
+        <div class="container">
+          <span class="pill-badge">Fast &amp; Direct Booking</span>
+          <h1 class="page-title">Start Your Smile Transformation Today</h1>
+          <p class="section-subtitle" id="contactHeroSubtitle">
+            Book a consultation — get a clear treatment plan, timeline, and transparent cost estimate.
+          </p>
+          <div class="trust-stats-pills" id="contactStatsPills"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid contact-grid-overlap">
+            <!-- Left Column: Call, WhatsApp, Google Maps Location & Embedded Map -->
+            <div class="contact-info-wrapper" id="contactInfoColumn"></div>
+
+            <!-- Right Column: Full WhatsApp Booking Form -->
+            <div class="contact-form-wrapper">
+              <div class="form-header">
+                <h2>Check Your Smile Eligibility</h2>
+                <p>
+                  Fill out your preferred treatment and slot in 30 seconds — your booking opens pre-filled in WhatsApp for instant confirmation.
+                </p>
+              </div>
+
+              <form id="appointmentForm" class="whatsapp-booking-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contactName">Full Name *</label>
+                    <input type="text" id="contactName" name="name" class="form-control" placeholder="Your full name" required />
+                    <div class="field-error" data-error-for="name">Please enter your name.</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="contactPhone">Mobile / WhatsApp Number *</label>
+                    <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+91 98765 43210" required />
+                    <div class="field-error" data-error-for="phone">Enter a valid 10-digit mobile number.</div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Email Address (Optional)</label>
+                  <input type="email" id="contactEmail" name="email" class="form-control" placeholder="you@example.com" />
+                </div>
+
+                <div class="form-group">
+                  <label for="contactTreatment">Select Treatment / Service *</label>
+                  <select id="contactTreatment" name="treatment" class="form-control" data-treatment-select required></select>
+                  <div class="field-error" data-error-for="treatment">Please select a treatment.</div>
+                  <div class="treatment-info-pill" data-treatment-pill></div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contactDate">Preferred Date</label>
+                    <input type="date" id="contactDate" name="date" class="form-control" data-date-input />
+                  </div>
+                  <div class="form-group">
+                    <label for="contactSlot">Preferred Time Slot</label>
+                    <select id="contactSlot" name="timeSlot" class="form-control" data-slot-select></select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactVisitType">Visit Type</label>
+                  <select id="contactVisitType" name="visitType" class="form-control" data-visit-select></select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage">Describe Your Concern (Optional)</label>
+                  <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="3"
+                    class="form-control"
+                    placeholder="E.g., I have a gap in my front teeth and want to know if aligners will work..."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-whatsapp btn-block">
+                  <i class="fa-brands fa-whatsapp"></i> Send Appointment Request on WhatsApp
+                </button>
+
+                <div class="form-status" data-form-status></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="siteFooter"></footer>
+
+    <script src="js/fallback-data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

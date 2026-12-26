@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Results &amp; Clinic Gallery | PerfectBite Orthodontic Center</title>
+    <meta
+      name="description"
+      content="View real before and after braces and invisible aligner smile transformations, plus tour our modern dental clinic."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" href="assets/site-icon.ico" type="image/x-icon" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body data-page="gallery">
+    <div class="top-bar" id="siteTopBar"></div>
+    <header class="header" id="header"></header>
+
+    <main>
+      <section class="page-header text-center">
+        <div class="container">
+          <span class="pill-badge">Clinical Proof &amp; Facility</span>
+          <h1 class="page-title">Transformations &amp; Clinic Gallery</h1>
+          <p class="section-subtitle">
+            Explore real before-and-after patient results with interactive comparison sliders, then take a look inside our modern clinic.
+          </p>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="clinical-data-row" id="galleryStatsBar"></div>
+      </div>
+
+      <!-- SECTION 1: CLINICAL RESULTS (BEFORE & AFTER ONLY) -->
+      <section class="section section-bg-white" id="results-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="pill-badge">Before &amp; After Results</span>
+            <h2 class="section-title">Verified Smile Transformations</h2>
+            <p class="section-subtitle">
+              Drag any slider to compare before and after, or click <strong>Compare Full Screen</strong> to slide in large view.
+            </p>
+            <div class="gallery-filters" role="tablist" aria-label="Filter clinical results">
+              <button type="button" class="filter-btn active" data-filter="all">All Results</button>
+              <button type="button" class="filter-btn" data-filter="aligners">Clear Aligners</button>
+              <button type="button" class="filter-btn" data-filter="braces">Orthodontic Braces</button>
+            </div>
+          </div>
+          <div class="gallery-grid" id="resultsGrid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: CLINIC & FACILITY GALLERY (SEPARATE SECTION, NO DOCTOR) -->
+      <section class="section section-bg-gray" id="clinic-gallery-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="pill-badge">Inside Our Clinic</span>
+            <h2 class="section-title">Clinic &amp; Facility Gallery</h2>
+            <p class="section-subtitle">
+              A clean, modern, and digitally equipped clinical environment built for comfortable orthodontic care.
+            </p>
+          </div>
+          <div class="gallery-grid" id="clinicGalleryGrid"></div>
+        </div>
+      </section>
+
+      <section class="section section-bg-white">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title" id="galleryWhyTitle">Why Patients Choose Us</h2>
+            <p class="section-subtitle">
+              Orthodontics is an investment in your health and confidence. We ensure predictable outcomes.
+            </p>
+          </div>
+          <div class="value-props-grid">
+            <div class="value-prop-card">
+              <div class="vp-icon"><i class="fa-solid fa-cube"></i></div>
+              <h3>No Guesswork</h3>
+              <p>Advanced 3D digital modeling lets you preview your projected alignment before wearing your first aligner or bracket.</p>
+            </div>
+            <div class="value-prop-card">
+              <div class="vp-icon"><i class="fa-regular fa-clock"></i></div>
+              <h3>Honest Timelines</h3>
+              <p>You receive a realistic treatment window based on clinical diagnostics, never exaggerated sales promises.</p>
+            </div>
+            <div class="value-prop-card">
+              <div class="vp-icon"><i class="fa-solid fa-tooth"></i></div>
+              <h3>Preserving Natural Teeth</h3>
+              <p>Our priority is solving crowding and bite concerns while preserving healthy natural teeth wherever clinically possible.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-block section-bg-gray">
+        <div class="container">
+          <h2 class="section-title">Ready for an Expert Assessment?</h2>
+          <p class="section-subtitle">
+            Schedule a clinical evaluation to discuss your treatment options, exact timeline, and projected results.
+          </p>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-whatsapp book-modal-trigger">
+              <i class="fa-brands fa-whatsapp"></i> Book Your Consultation
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="siteFooter"></footer>
+
+    <script src="js/fallback-data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

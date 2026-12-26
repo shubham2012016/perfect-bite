@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PerfectBite Orthodontic Center | Invisible Aligners &amp; Braces</title>
+    <meta
+      name="description"
+      content="Specialist orthodontic care, invisible aligners, ceramic &amp; metal braces. Book your consultation directly on WhatsApp."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" href="assets/site-icon.ico" type="image/x-icon" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body data-page="home">
+    <!-- Top Bar (Hydrated from data/site-data.json) -->
+    <div class="top-bar" id="siteTopBar"></div>
+
+    <!-- Header Navigation (Hydrated from data/site-data.json) -->
+    <header class="header" id="header"></header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="homeHero"></section>
+
+      <!-- Trust Bar -->
+      <div class="trust-bar" id="homeTrustBar"></div>
+
+      <!-- About Doctor -->
+      <section class="section section-bg-white" id="about">
+        <div class="container" id="homeAboutDoctor"></div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section class="section section-bg-gray">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title">Why Choose Us</h2>
+            <p class="section-subtitle">
+              Specialist-led care, digital 3D smile planning, and transparent pricing with zero hidden surprises.
+            </p>
+          </div>
+          <div class="why-grid" id="homeWhyGrid"></div>
+        </div>
+      </section>
+
+      <!-- Treatments & Pricing -->
+      <section class="section section-bg-white" id="services">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title">Advanced Orthodontic Solutions</h2>
+            <p class="section-subtitle">
+              Tailored treatments designed for your bite, aesthetics, and budget. Select any treatment to book instantly on WhatsApp.
+            </p>
+          </div>
+          <div class="services-grid" id="homeServicesGrid"></div>
+          <div class="pricing-anchoring" id="homePricingAnchoring"></div>
+        </div>
+      </section>
+
+      <!-- Clinical Proof & Before/After -->
+      <section class="section section-bg-gray" id="proof">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title">Clinical Proof &amp; Transformations</h2>
+            <p class="section-subtitle">
+              Drag the sliders below to compare real orthodontic transformations.
+            </p>
+          </div>
+          <div class="results-grid" id="homeResultsGrid"></div>
+          <div class="text-center" style="margin-top: 28px;">
+            <a href="gallery.html" class="btn btn-secondary">View Full Transformation Gallery</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Reviews -->
+      <section class="section section-bg-white" id="reviews">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title">What Our Patients Say</h2>
+            <p class="section-subtitle">
+              Verified stories from patients who completed their smile journeys with us.
+            </p>
+          </div>
+          <div class="reviews-grid" id="homeReviewsGrid"></div>
+          <div class="text-center" style="margin-top: 28px;">
+            <a href="testimonials.html" class="btn btn-secondary">Read More Patient Stories</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking & Location Section -->
+      <section class="section section-bg-gray" id="contact">
+        <div class="container">
+          <div class="booking-grid">
+            <div id="homeBookingInfo"></div>
+
+            <div class="booking-form-card">
+              <div class="form-header">
+                <h3>Request a Consultation</h3>
+                <p>Choose your treatment and preferred slot — submits directly to WhatsApp.</p>
+              </div>
+
+              <form id="appointmentForm" class="whatsapp-booking-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="homeName">Full Name *</label>
+                    <input type="text" id="homeName" name="name" class="form-control" placeholder="Your full name" required />
+                    <div class="field-error" data-error-for="name">Please enter your name.</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="homePhone">Mobile / WhatsApp Number *</label>
+                    <input type="tel" id="homePhone" name="phone" class="form-control" placeholder="+91 98765 43210" required />
+                    <div class="field-error" data-error-for="phone">Enter a valid 10-digit mobile number.</div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="homeTreatment">Select Treatment / Service *</label>
+                  <select id="homeTreatment" name="treatment" class="form-control" data-treatment-select required></select>
+                  <div class="field-error" data-error-for="treatment">Please select a treatment.</div>
+                  <div class="treatment-info-pill" data-treatment-pill></div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="homeDate">Preferred Date</label>
+                    <input type="date" id="homeDate" name="date" class="form-control" data-date-input />
+                  </div>
+                  <div class="form-group">
+                    <label for="homeSlot">Preferred Time Slot</label>
+                    <select id="homeSlot" name="timeSlot" class="form-control" data-slot-select></select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="homeVisitType">Visit Type</label>
+                  <select id="homeVisitType" name="visitType" class="form-control" data-visit-select></select>
+                </div>
+
+                <div class="form-group">
+                  <label for="homeMessage">Message / Teeth Concern (Optional)</label>
+                  <textarea
+                    id="homeMessage"
+                    name="message"
+                    rows="3"
+                    class="form-control"
+                    placeholder="Tell us briefly about your teeth concerns..."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-whatsapp btn-block">
+                  <i class="fa-brands fa-whatsapp"></i> Get My Consultation Slot on WhatsApp
+                </button>
+
+                <div class="form-status" data-form-status></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Hydrated from data/site-data.json) -->
+    <footer class="footer" id="siteFooter"></footer>
+
+    <script src="js/fallback-data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
