@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Book Appointment &amp; Location | PerfectBite Orthodontic Center</title>
+    <title>
+      Book Appointment &amp; Location | PerfectBite Orthodontic Center
+    </title>
     <meta
       name="description"
       content="Book your orthodontic consultation. Call, chat on WhatsApp, or get Google Maps directions directly to our clinic."
@@ -21,6 +23,38 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Your Clinic Name | Specialist Dental Care"
+    />
+    <meta
+      property="og:description"
+      content="Professional dental care and specialist treatments. Book your consultation today."
+    />
+    <meta
+      property="og:image"
+      content="https://perfect-bite.pages.dev/assets/og-image.jpg"
+    />
+    <meta property="og:url" content="https://perfect-bite.pages.dev/" />
+    <meta property="og:site_name" content="PerfectBite Orthodontic Center" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Your Clinic Name | Specialist Dental Care"
+    />
+    <meta
+      name="twitter:description"
+      content="Professional dental care and specialist treatments."
+    />
+    <meta
+      name="twitter:image"
+      content="https://perfect-bite.pages.dev/assets/og-image.jpg"
+    />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
 
@@ -34,7 +68,8 @@
           <span class="pill-badge">Fast &amp; Direct Booking</span>
           <h1 class="page-title">Start Your Smile Transformation Today</h1>
           <p class="section-subtitle" id="contactHeroSubtitle">
-            Book a consultation — get a clear treatment plan, timeline, and transparent cost estimate.
+            Book a consultation — get a clear treatment plan, timeline, and
+            transparent cost estimate.
           </p>
           <div class="trust-stats-pills" id="contactStatsPills"></div>
         </div>
@@ -51,54 +86,112 @@
               <div class="form-header">
                 <h2>Check Your Smile Eligibility</h2>
                 <p>
-                  Fill out your preferred treatment and slot in 30 seconds — your booking opens pre-filled in WhatsApp for instant confirmation.
+                  Fill out your preferred treatment and slot in 30 seconds —
+                  your booking opens pre-filled in WhatsApp for instant
+                  confirmation.
                 </p>
               </div>
 
-              <form id="appointmentForm" class="whatsapp-booking-form" novalidate>
+              <form
+                id="appointmentForm"
+                class="whatsapp-booking-form"
+                novalidate
+              >
                 <div class="form-row-2">
                   <div class="form-group">
                     <label for="contactName">Full Name *</label>
-                    <input type="text" id="contactName" name="name" class="form-control" placeholder="Your full name" required />
-                    <div class="field-error" data-error-for="name">Please enter your name.</div>
+                    <input
+                      type="text"
+                      id="contactName"
+                      name="name"
+                      class="form-control"
+                      placeholder="Your full name"
+                      required
+                    />
+                    <div class="field-error" data-error-for="name">
+                      Please enter your name.
+                    </div>
                   </div>
                   <div class="form-group">
                     <label for="contactPhone">Mobile / WhatsApp Number *</label>
-                    <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+91 98765 43210" required />
-                    <div class="field-error" data-error-for="phone">Enter a valid 10-digit mobile number.</div>
+                    <input
+                      type="tel"
+                      id="contactPhone"
+                      name="phone"
+                      class="form-control"
+                      placeholder="+91 98765 43210"
+                      required
+                    />
+                    <div class="field-error" data-error-for="phone">
+                      Enter a valid 10-digit mobile number.
+                    </div>
                   </div>
                 </div>
 
                 <div class="form-group">
                   <label for="contactEmail">Email Address (Optional)</label>
-                  <input type="email" id="contactEmail" name="email" class="form-control" placeholder="you@example.com" />
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    class="form-control"
+                    placeholder="you@example.com"
+                  />
                 </div>
 
                 <div class="form-group">
-                  <label for="contactTreatment">Select Treatment / Service *</label>
-                  <select id="contactTreatment" name="treatment" class="form-control" data-treatment-select required></select>
-                  <div class="field-error" data-error-for="treatment">Please select a treatment.</div>
+                  <label for="contactTreatment"
+                    >Select Treatment / Service *</label
+                  >
+                  <select
+                    id="contactTreatment"
+                    name="treatment"
+                    class="form-control"
+                    data-treatment-select
+                    required
+                  ></select>
+                  <div class="field-error" data-error-for="treatment">
+                    Please select a treatment.
+                  </div>
                   <div class="treatment-info-pill" data-treatment-pill></div>
                 </div>
 
                 <div class="form-row-2">
                   <div class="form-group">
                     <label for="contactDate">Preferred Date</label>
-                    <input type="date" id="contactDate" name="date" class="form-control" data-date-input />
+                    <input
+                      type="date"
+                      id="contactDate"
+                      name="date"
+                      class="form-control"
+                      data-date-input
+                    />
                   </div>
                   <div class="form-group">
                     <label for="contactSlot">Preferred Time Slot</label>
-                    <select id="contactSlot" name="timeSlot" class="form-control" data-slot-select></select>
+                    <select
+                      id="contactSlot"
+                      name="timeSlot"
+                      class="form-control"
+                      data-slot-select
+                    ></select>
                   </div>
                 </div>
 
                 <div class="form-group">
                   <label for="contactVisitType">Visit Type</label>
-                  <select id="contactVisitType" name="visitType" class="form-control" data-visit-select></select>
+                  <select
+                    id="contactVisitType"
+                    name="visitType"
+                    class="form-control"
+                    data-visit-select
+                  ></select>
                 </div>
 
                 <div class="form-group">
-                  <label for="contactMessage">Describe Your Concern (Optional)</label>
+                  <label for="contactMessage"
+                    >Describe Your Concern (Optional)</label
+                  >
                   <textarea
                     id="contactMessage"
                     name="message"
@@ -109,7 +202,8 @@
                 </div>
 
                 <button type="submit" class="btn btn-whatsapp btn-block">
-                  <i class="fa-brands fa-whatsapp"></i> Send Appointment Request on WhatsApp
+                  <i class="fa-brands fa-whatsapp"></i> Send Appointment Request
+                  on WhatsApp
                 </button>
 
                 <div class="form-status" data-form-status></div>
